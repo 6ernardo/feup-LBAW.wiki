@@ -32,7 +32,7 @@ Here are defined the permissions used by each module, necessary to access its da
 ## 3. OpenAPI Specification
 
 
-[UPConnect OpenAPI Specification](https://git.fe.up.pt/lbaw/lbaw2324/lbaw2381/-/blob/main/docs/a7_openapi.yaml?ref_type=heads)
+[UPConnect OpenAPI Specification](https://github.com/6ernardo/feup-LBAW/blob/main/docs/a7_openapi.yaml)
 
 ````yaml
 openapi: 3.0.0
@@ -1847,8 +1847,7 @@ Login Credentials:
 - client@client.com
 - 1234567890
 
-The prototype source code is available at https://git.fe.up.pt/lbaw/lbaw2324/lbaw2381
-
+The prototype source code is available at https://github.com/6ernardo/feup-LBAW
 ## Revision history
 
 No changes were made.
